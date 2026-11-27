@@ -8,4 +8,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Apache License 2.0 with NOTICE file requiring attribution to Enclave.
 - Organization profile README describing Enclave and its repositories.
